@@ -1,0 +1,1 @@
+这是一个用于在openshift上部署PHP7环境的脚本使用Tengine作为处理服务器，理论上可以替换为Apache进行处理。
