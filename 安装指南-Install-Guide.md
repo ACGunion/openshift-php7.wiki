@@ -15,7 +15,7 @@ https://openshift.redhat.com/app/console/application_type/cart!diy-0.1
                  
 `cd php7`
            
-`chmood 755 nginx.sh`
+`chmod 755 nginx.sh`
                
 `./nginx.sh`
             
